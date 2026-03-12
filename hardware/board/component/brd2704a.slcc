@@ -9,7 +9,7 @@
     sbom:
       license: Zlib
 - requires:
-  - name: mgm240pb32vna
+  - name: mgm240sd22vna
   - name: brd2704a_config
 - provides:
   - name: brd2704a
@@ -42,7 +42,7 @@
   - board:pn:BRD2704
   - board:variant:A
   - board:revision:A00
-  - board:device:mgm240pb32vna
+  - board:device:mgm240sd22vna
   - hardware:has:vcom
   - hardware:has:pti
   - hardware:has:led:1
